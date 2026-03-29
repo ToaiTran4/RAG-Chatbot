@@ -1,0 +1,14 @@
+gpt4all
+langchain-google-genai
+langchain-qdrant
+qdrant-client
+fastapi
+uvicorn
+langchain
+langchain-community
+docx2txt
+pypdf
+python-dotenv
+python-multipart
+langchain-text-splitters
+numpy
